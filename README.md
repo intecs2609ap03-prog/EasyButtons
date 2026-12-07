@@ -24,17 +24,23 @@ package easybuttons;
 
 public class SampleApp {
     public static void main(String[] args) {
-        EasyButtons app = new EasyButtons("サンプルツール");
-
-        app.addButton("挨拶を表示する", currentText -> {
-            if (currentText.isEmpty()) {
-                return "こんにちは！";
-            }
-            return currentText + "\nこんにちは！";
-        });
-
-        app.addButton("クリア", currentText -> "");
-
-        app.show();
-    }
+		var t = new EasyButtons(); 
+		t.addButton("ボタン1の解説です。hoge fuga piyo ~~~ ", Sandbox::action1);
+		t.addButton("ボタン2の解説です。hoge fuga piyo ~~~ ", Sandbox::action2);
+		t.addButton("ボタン3の解説です。hoge fuga piyo ~~~ ", Sandbox::action3);
+		t.show();
+	}
+	
+	private static String action1(String arg) { //引数は現在の出力窓
+		return "ボタン1が押されました。"; //戻り値が出力窓に表示される
+	}
+	
+	private static String action2(String arg) { //引数は現在の出力窓
+		return "ボタン2が押されました。"; //戻り値が出力窓に表示される
+	}
+	
+	private static String action3(String arg) { //引数は現在の出力窓
+		return "ボタン3が押されました。"; //戻り値が出力窓に表示される
+	}
 }
+```
