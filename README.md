@@ -1,5 +1,7 @@
 # EasyButtons
 
+[リファレンス](https://intecs2609ap03-prog.github.io/EasyButtons/)
+
 ボタンと出力用テキストエリアのみを備えた、シンプルなSwingベースのツール作成用Javaライブラリです。  
 小さな検証ツールや学習用・簡易ユーティリティのGUIを素早く組み立てることを目的としています。
 
