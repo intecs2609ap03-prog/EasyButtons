@@ -20,9 +20,11 @@
 ### 1. 最小構成の例
 
 ```java
-package easybuttons;
+package app;
 
-public class SampleApp {
+import easybuttons.EasyButtons;
+
+public class App {
     public static void main(String[] args) {
 		var t = new EasyButtons(); 
 		t.addButton("ボタン1の解説です。hoge fuga piyo ~~~ ", Sandbox::action1);
